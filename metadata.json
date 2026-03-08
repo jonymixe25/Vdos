@@ -1,0 +1,5 @@
+{
+  "name": "Video Uploader",
+  "description": "Una aplicación para subir y guardar videos en una carpeta local.",
+  "requestFramePermissions": []
+}
